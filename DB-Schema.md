@@ -1,0 +1,3 @@
+[DB Schema](https://dbdiagram.io/d/5f695d287da1ea736e2ec489)
+
+![DB schema](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2878d2d2-e4b5-4e4c-95a9-febfa63c60f9/Db_Schema.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20200922%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20200922T122548Z&X-Amz-Expires=86400&X-Amz-Signature=96c263b446a9edb43aa1398bddd4fe5c81db18b18b293abc3e4920226f4d32a7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Db_Schema.png%22)
